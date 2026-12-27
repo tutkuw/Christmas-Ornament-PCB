@@ -1,5 +1,11 @@
 # Christmas-Ornament-PCB
 Cool looking christmas ornament pcb with leds
+shaped like a christmas tree :D
+
+<img width="1010" height="221" alt="swappy-20261227-121215" src="https://github.com/user-attachments/assets/2fe94f2e-ea97-4f7e-8c49-d62957ae2348" />
+
+
+
 
 
 
